@@ -43,6 +43,10 @@ button:hover {
     background-color: #64ac3d;
 }
 
+button:active {
+    background-color: #8cc56d;
+}
+
 nav {
     display: flex; /* alinha ul + botão */
     align-items: center;
