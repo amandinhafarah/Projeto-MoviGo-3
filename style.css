@@ -1,0 +1,153 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+/*Quer alinhar filhos de um elemento → coloca display: flex no pai
+Quer alinhar os itens da lista → ul { display: flex }
+Quer alinhar lista + botão → nav { display: flex }*/
+
+header {
+    line-height: 100%;
+    cursor: pointer;
+    margin-top: 47px;
+    margin-left: 42px;
+    display: flex;
+}
+
+header a {
+    font-size: 14px;
+    text-decoration: none;
+    color: #17233D;
+    font-weight: 400;
+}
+
+header ul {
+    list-style: none;
+    display: flex; /* alinha os li */
+    gap: 30px;
+}
+
+#button {
+    background-color: #61c94c;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #64ac3d;
+}
+
+nav {
+    display: flex; /* alinha ul + botão */
+    align-items: center;
+    gap: 20px;
+}
+
+.image {
+    margin: 163px 0 0 121px;
+    
+}
+
+main {
+    display: flex;
+    gap: 50px;
+    align-items: center;
+    justify-content: center;
+}
+
+.content {
+    margin-top: 20px;
+    margin-left: 84px;
+    width: 493px;
+}
+
+h1 {
+    font-size: 62px;
+    font-weight: 700;
+    line-height: 82px;
+    color: #161A49;
+    height: 164px;
+    width: 582px;
+    margin-top: 96px;
+
+}
+
+.description {
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 33px;
+    color: #4B505A;
+    margin-top: 47px;
+}
+
+.learn {
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 100%;
+    color: #6FBF44;
+    cursor: pointer;
+    margin-top: 55px;
+    background: transparent;
+    border: none;
+}
+
+@media screen and (max-width: 900px) {
+    header {
+        justify-content: flex-end; /* Joga o botão Sign up para a direita */
+        margin-right: 20px;
+    }
+
+    header ul {
+        display: none;
+    }
+
+    main {
+        display: flex;
+        flex-direction: column; /* Empilha os itens */
+        align-items: center;    /* Centraliza horizontalmente */
+        text-align: center;
+        gap: 20px;
+    }
+
+    .content {
+        margin-left: 0; /* Remove a margem da versão desktop */
+        width: 90%;     /* Garante que não cole nas bordas */
+        order: 1;       /* Garante que o texto venha primeiro */
+    }
+
+    .image {
+        margin: 20px 0 0 0; /* Remove os recuos exagerados do desktop */
+        order: 2;           /* Garante que a imagem venha depois do texto */
+    }
+
+    .image img {
+        max-width: 100%;    /* Faz a imagem caber na tela */
+        height: auto;
+        padding: 30px;
+    }
+
+    h1 {
+        width: 100%;
+        height: auto;       /* Deixa o título respirar */
+        margin-bottom: 10px;
+        font-size: 30px;
+        line-height: 30px;
+    }
+
+    p {
+        align-items: center;
+        text-align: center;
+    }
+
+    .learn {
+        margin-top: 26px;
+        margin-bottom: 59px;
+        
+    }
+}
