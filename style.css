@@ -39,11 +39,11 @@ header ul {
     cursor: pointer;
 }
 
-button:hover {
-    background-color: #64ac3d;
+#button:hover {
+    background-color: #64b439;
 }
 
-button:active {
+#button:active {
     background-color: #88c467;
 }
 
